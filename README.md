@@ -13,6 +13,7 @@ I also run IT for 200+ staff across East Africa, so I write software that someon
 | [lime-ad-blocker](https://github.com/ThuoBrian/lime-ad-blocker) | clap, ureq, thiserror | Hosts-file ad blocker for Linux, macOS and Windows. Downloads and parsing run unprivileged; a small privileged path rewrites the hosts file atomically and backs it up first. `unsafe` forbidden, clippy pedantic. |
 | [model-downloader](https://github.com/ThuoBrian/model-downloader) | egui, tokio, reqwest | Desktop app for fetching GGUF models on Windows and macOS. Streams multi-GB files with resume and SHA-256 verification; platform code via `windows-sys` and `libc`. |
 | [disk-scavenger](https://github.com/ThuoBrian/disk-scavenger) | clap, rayon, walkdir | Finds large files, duplicates and cache folders with a parallel scan. Moves files to the trash instead of deleting them. |
+| [pr-context-builder](https://github.com/ThuoBrian/pr-context-builder) | git2, tokio, reqwest | Builds a structured review briefing from a local commit range or a GitHub PR. Emits JSON on its own, or passes the context to a local Ollama model or an OpenAI-compatible API. |
 | [Laptop Inventory API](https://github.com/ThuoBrian/Laptop_Inventory_CLI) | Actix-web, PostgreSQL, SQLx | Tracks hardware assignments. Compile-time checked queries and versioned migrations. |
 
 ### AI / Python
